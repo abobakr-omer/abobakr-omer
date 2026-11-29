@@ -105,3 +105,7 @@ A sensor-driven application that reads temperature and smoke inputs and controls
 ## Contact
 
 For QA and software testing opportunities, reach me through [LinkedIn](https://www.linkedin.com/in/eng-abo-bakr-omer) or [bakromer23@gmail.com](mailto:bakromer23@gmail.com).
+
+## Run the portfolio projects
+
+Start with the [OrangeHRM Playwright guide](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa#readme) for an end-to-end QA example, then try the [SauceDemo Selenium guide](https://github.com/abobakr-omer/POM_Test#readme) to compare Java-based automation and reporting. The [E-Wallet guide](https://github.com/abobakr-omer/EraaSoft_Tasks/tree/main/E_Wallet_Servelt%26JSP/E-Wallet#readme) walks through a local Oracle and Tomcat setup.
