@@ -25,7 +25,7 @@ A UI QA workflow covering authentication and employee-management scenarios, from
 - The published run records **25 passed and 1 failed**. The failure is retained as a regression check for a documented product defect.
 - Distinguished product defects from selector, synchronization, test-data, and automation issues before changing tests.
 
-**Review:** [QA summary](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/artifacts/final/qa-summary.md) · [Test cases](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/artifacts/03-test-design/test-cases.csv) · [Automation code](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/tree/main/automation%20script) · [Defect example](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/evidence/bugs/BUG-PIM-001.md)
+**Review:** [QA summary](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/artifacts/final/qa-summary.md) · [Test cases](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/artifacts/03-test-design/test-cases.csv) · [Automation code](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/tree/main/automation) · [Defect example](https://github.com/abobakr-omer/orangehrm-ai-assisted-ui-qa/blob/main/evidence/bugs/BUG-PIM-001.md)
 
 *Scope: UI testing on the OrangeHRM demo; this project does not demonstrate API or performance testing.*
 
