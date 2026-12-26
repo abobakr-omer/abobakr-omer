@@ -4,7 +4,7 @@
 
 I test web, mobile, API, and database workflows and build automation with Java, Selenium, TestNG, and SHAFT. My portfolio also includes AI-assisted UI testing with Playwright and TypeScript, Java backend applications, and AVR embedded systems.
 
-My professional software testing experience includes Sheen Information Technology, Asgatech, and Qabilah. I focus on clear test cases, reproducible defects, database validation, and regression testing in Agile teams.
+My professional software testing experience includes Wonder Travel, Asgatech, and Qabilah. I focus on clear test cases, reproducible defects, database validation, and regression testing in Agile teams.
 
 [LinkedIn](https://www.linkedin.com/in/eng-abo-bakr-omer) · [Email](mailto:bakromer23@gmail.com) · [Download my CV](./Aboubakr-Omar-QA-Engineer-CV.pdf)
 
