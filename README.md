@@ -1,6 +1,10 @@
 # Aboubakr Omar Ibnelkhatab Mohamed
 
-**Software QA and Testing Engineer · ISTQB CTFL and CT-MAT certified**
+**Software Testing Engineer (QA/QC) · AI-Assisted Test Specialist · Java Backend · ISTQB® CTFL and CT-MAT certified**
+
+At Wonder Travel, I built an agentic AI testing workflow with Claude Code and MCP servers for Playwright, Postman, MySQL and Azure DevOps, and I review its work at every step.
+
+I also build Java backend projects with Spring Boot, Spring MVC, REST APIs, Servlets/JSP, JDBC and Oracle SQL. You can find them in my [EraaSoft projects](https://github.com/abobakr-omer/EraaSoft_Tasks).
 
 I test web, mobile, API, and database workflows and build automation with Java, Selenium, TestNG, and SHAFT. My portfolio also includes AI-assisted UI testing with Playwright and TypeScript, Java backend applications, and AVR embedded systems.
 
